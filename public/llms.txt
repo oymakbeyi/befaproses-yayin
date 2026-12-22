@@ -11,6 +11,7 @@
 - [Sıcaklık Sensörü ve Sıcaklık Transmitteri](https://test.befaproses.com/urunler/sicaklik-sensoru/): Sıcaklık sensörü çeşitleri: Pt100 mü, termokupl mu seçilir? Sıcaklık transmitteri, sensör ve termowell için ölçüm noktanızı yazın, teklif isteyin.
 
 ## Ürünler
+- [Bakiye Klor Ölçüm Cihazı: SEKO Kontrol 800](https://test.befaproses.com/urunler/analiz/bakiye-klor-analizoru/): Klor ölçüm cihazı SEKO Kontrol 800: bakiye kloru sürekli (online) ölçer; 4-20 mA, frekans ve röle çıkışı, Modbus RTU. Befa Proses'ten teklif isteyin.
 - [Otomatik Numune Alma Cihazı (Kompozit)](https://test.befaproses.com/urunler/analiz/kompozit-numune-alma-cihazi/): Otomatik numune alma cihazı: atık su, rögar ve kanaldan zamana ya da akışa göre kompozit numune alır. Taşınabilir, sabit, soğutmalı tip. Teklif isteyin.
 - [SEKO Kontrol 100 Çok Parametreli Ölçüm Cihazı](https://test.befaproses.com/urunler/analiz/olcum-ve-kontrol-cihazi-k100/): SEKO Kontrol 100 çok parametreli ölçüm ve kontrol cihazı: pH/ORP, iletkenlik ve debi sürümleri, 2 izoleli 4-20 mA, PWM röle. Teklif isteyin.
 - [SEKO Kontrol 40 pH/ORP İletkenlik Ölçüm Cihazı](https://test.befaproses.com/urunler/analiz/ph-orp-iletkenlik-olcum-cihazi-k40/): İletkenlik ölçüm cihazı SEKO Kontrol 40: K040CD ile 0-200 mS iletkenlik, K040PR ile pH/ORP; 2 röle, 4-20 mA çıkış. Befa Proses'ten teklif isteyin.
