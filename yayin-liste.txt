@@ -1750,8 +1750,6 @@ kataloglar/seko-msv-en.pdf
 kataloglar/seko-ps2-en.pdf
 kataloglar/seko-tekna-tpg-en.pdf
 kataloglar/seko-tekna-tpr-en.pdf
-kataloglar/smp858-dst-direct-mounting-diaphragm-1.pdf
-kataloglar/smp858-dst-remote-diaphragm-pressure-transmitter.pdf
 kataloglar/tcr410mp-befa-en.pdf
 kataloglar/technical-data-aks.pdf
 kataloglar/technical-data-ms1.pdf
