@@ -1827,5 +1827,6 @@ urunler/seviye-sensoru/radar-seviye-sensoru-bcr1000/index.html
 urunler/seviye-sensoru/radar-seviye-sensoru-bcr1100/index.html
 urunler/seviye-sensoru/titresim-tip-seviye-salteri/index.html
 urunler/seviye-sensoru/ultrasonik-seviye-sensoru/index.html
+urunler/sicaklik-sensoru/index.html
 uygulamanizi-anlatin/index.html
 yayin-surumu.txt
