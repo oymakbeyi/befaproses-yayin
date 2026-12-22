@@ -196,7 +196,7 @@ RewriteRule ^wp-content/uploads/2019/03/BEFA-BDP10-EN\.pdf$ /kataloglar/befa-bdp
 RewriteRule ^wp-content/uploads/2019/03/BEFA-BMMF2200-EN\.pdf$ /kataloglar/befa-bmmf2200-en.pdf [R=301,L]
 RewriteRule ^wp-content/uploads/2019/03/BEFA-BVFM-V1-TR\.pdf$ /kataloglar/befa-bvfm-v1-tr.pdf [R=301,L]
 RewriteRule ^wp-content/uploads/2019/03/BMF2000-BEFA-TR\.pdf$ /kataloglar/bmf2000-befa-tr.pdf [R=301,L]
-RewriteRule ^wp-content/uploads/2019/03/TCR410MP-BEFA-EN\.pdf$ /kataloglar/tcr410mp-befa-en.pdf [R=301,L]
+RewriteRule ^wp-content/uploads/2019/03/TCR410MP-BEFA-EN\.pdf$ /urunler/seviye-sensoru/radar-seviye-sensoru-bcr1000/ [R=301,L]
 RewriteRule ^wp-content/uploads/2020/02/BEFA-BCMF3100-EN\.pdf$ /kataloglar/befa-bcmf3100-en-202002.pdf [R=301,L]
 RewriteRule ^wp-content/uploads/2020/02/BEFA-BCUF3000-TR\.pdf$ /kataloglar/befa-bcuf3000-tr-202002.pdf [R=301,L]
 RewriteRule ^wp-content/uploads/2020/02/BEFA-BMF2000-EN\.pdf$ /kataloglar/befa-bmf2000-en.pdf [R=301,L]
@@ -205,11 +205,13 @@ RewriteRule ^wp-content/uploads/2020/02/BEFA-BPT10-EN-1\.pdf$ /kataloglar/befa-b
 RewriteRule ^wp-content/uploads/2020/02/BEFA-BPT10-EN\.pdf$ /kataloglar/befa-bpt10-en-202002.pdf [R=301,L]
 RewriteRule ^wp-content/uploads/2020/02/BEFA-BTF2100-EN\.pdf$ /kataloglar/befa-btf2100-en-202002.pdf [R=301,L]
 RewriteRule ^wp-content/uploads/2020/02/BEFA-BUF3000-EN\.pdf$ /kataloglar/befa-buf3000-en.pdf [R=301,L]
-RewriteRule ^wp-content/uploads/2020/02/NEW-FLOW-TLF-SERİES\.pdf$ /kataloglar/new-flow-tlf-series.pdf [R=301,L]
+RewriteRule ^wp-content/uploads/2020/02/NEW-FLOW-TLF-SERİES\.pdf$ /urunler/debimetre/termal-kutlesel-debimetre-btmf6100/ [R=301,L]
 RewriteRule ^kataloglar/dmp305x-tst-s-gp\.pdf$ /urunler/basinc-transmitteri/smart-basinc-transmitteri/ [R=301,L]
 RewriteRule ^kataloglar/dmp305x-dst-dp\.pdf$ /urunler/basinc-transmitteri/ [R=301,L]
 RewriteRule ^kataloglar/smp858-dst-direct-mounting-diaphragm-1\.pdf$ /urunler/basinc-transmitteri/ [R=301,L]
 RewriteRule ^kataloglar/smp858-dst-remote-diaphragm-pressure-transmitter\.pdf$ /urunler/basinc-transmitteri/ [R=301,L]
+RewriteRule ^kataloglar/new-flow-tlf-series\.pdf$ /urunler/debimetre/termal-kutlesel-debimetre-btmf6100/ [R=301,L]
+RewriteRule ^kataloglar/tcr410mp-befa-en\.pdf$ /urunler/seviye-sensoru/radar-seviye-sensoru-bcr1000/ [R=301,L]
 </IfModule>
 <IfModule mod_headers.c>
 Header set X-Robots-Tag "noindex, nofollow"
